@@ -1,3 +1,9 @@
+## [1.4.0-dev.4](https://github.com/NekoGryphou/gryphous-morphe-patches/compare/v1.4.0-dev.3...v1.4.0-dev.4) (2026-12-07)
+
+### 🐛 Bug Fixes
+
+* **grindr:** short-circuit PairIP LicenseActivity to stop Play Store redirect ([5e40f47](https://github.com/NekoGryphou/gryphous-morphe-patches/commit/5e40f472ea780bb792a25817b43f20df5bbfcf2b))
+
 ## [1.4.0-dev.3](https://github.com/NekoGryphou/gryphous-morphe-patches/compare/v1.4.0-dev.2...v1.4.0-dev.3) (2026-12-07)
 
 ### ✨ New Features

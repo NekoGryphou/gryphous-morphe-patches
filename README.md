@@ -15,7 +15,7 @@ This repository contains Morphe patches that:
 ## Patches list
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.4.0-dev.3](https://github.com/NekoGryphou/gryphous-morphe-patches/releases/tag/v1.4.0-dev.3)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;15 patches total
+> **[v1.4.0-dev.4](https://github.com/NekoGryphou/gryphous-morphe-patches/releases/tag/v1.4.0-dev.4)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;15 patches total
 <details open>
 <summary>📦 Grindr&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
 <br>
