@@ -1,3 +1,9 @@
+## [1.4.0-dev.2](https://github.com/NekoGryphou/gryphous-morphe-patches/compare/v1.4.0-dev.1...v1.4.0-dev.2) (2026-12-07)
+
+### ✨ New Features
+
+* **grindr:** add hide ads patch ([45785ed](https://github.com/NekoGryphou/gryphous-morphe-patches/commit/45785ed29049a938fe2e6a3fdd5d14f2fe60f2c0))
+
 ## [1.4.0-dev.1](https://github.com/NekoGryphou/gryphous-morphe-patches/compare/v1.3.0...v1.4.0-dev.1) (2026-10-26)
 
 ### ✨ New Features
