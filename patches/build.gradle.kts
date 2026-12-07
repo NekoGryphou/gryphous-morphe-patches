@@ -3,7 +3,7 @@ group = "io.github.nekogryphou.morphe.patches"
 patches {
     about {
         name = "Gryphou's Morphe Patches"
-        description = "Android app patches for Crunchyroll, De'Longhi Comfort, PETKIT, and Smart Life."
+        description = "Android app patches for Crunchyroll, De'Longhi Comfort, Grindr, PETKIT, and Smart Life."
         source = "https://github.com/NekoGryphou/gryphous-morphe-patches"
         author = "NekoGryphou"
         contact = "darkosdash@gmail.com"
