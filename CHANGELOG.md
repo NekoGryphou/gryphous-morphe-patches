@@ -1,3 +1,9 @@
+## [1.4.0-dev.3](https://github.com/NekoGryphou/gryphous-morphe-patches/compare/v1.4.0-dev.2...v1.4.0-dev.3) (2026-12-07)
+
+### ✨ New Features
+
+* **grindr:** bypass Play Store install requirement ([6457293](https://github.com/NekoGryphou/gryphous-morphe-patches/commit/645729360897a3d915807cc474dc8fae36481e57))
+
 ## [1.4.0-dev.2](https://github.com/NekoGryphou/gryphous-morphe-patches/compare/v1.4.0-dev.1...v1.4.0-dev.2) (2026-12-07)
 
 ### ✨ New Features
